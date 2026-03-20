@@ -1,6 +1,7 @@
 streamlit
 matplotlib
 seaborn
+fpdf
 pandas
 numpy
 scikit-learn
